@@ -1,0 +1,6 @@
+node_modules
+.idea
+.vscode
+.vs_code
+
+pnpm-lock.yaml
